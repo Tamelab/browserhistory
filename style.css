@@ -16,3 +16,11 @@ img {
   vertical-align: middle;
   margin-right: 10px;
 }
+.browser-columns {
+  display: flex;
+  gap: 20px;
+}
+
+.browser-columns > section {
+  width: 300px;
+}
